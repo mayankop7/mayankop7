@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="dfc3857de5fb3b4c88e190190bbbdc619b204855f3e96f4b27e08e63453f8f93.png" width="300" alt="Mayank Banner">
+<img src="dfc3857de5fb3b4c88e190190bbbdc619b204855f3e96f4b27e08e63453f8f93.png" width="600" alt="Mayank Banner">
 
 # Hi there, I'm Mayank 👋
 
