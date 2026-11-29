@@ -22,7 +22,7 @@
 
 ### 📫 Connect with me
 <!-- Apne links yahan daal dena (Discord, YouTube, etc.) -->
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](1561708992747806721)
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1561708992747806721⁠)
 
 ---
 
