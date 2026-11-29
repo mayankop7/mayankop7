@@ -1,17 +1,37 @@
-## Hi there 👋
-my name is mayank
+<div align="center">
 
-<!--
-**mayankop7/mayankop7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="banner.png" width="300" alt="Mayank Banner">
 
-Here are some ideas to get you started:
+# Hi there, I'm Mayank 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+### Building cool stuff with code & creativity
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Hi+there+Mayank;Exploring+the+world+of+code;Always+learning+something+new;Welcome+to+my+GitHub" alt="Typing SVG" />
+
+</div>
+
+---
+
+### ✨ About Me
+- 🚀 Passionate about technology and building things
+- 💜 Love clean designs and purple vibes
+- 📚 Currently learning and exploring new stuff
+- 🌱 Open to collaborations and new ideas
+
+---
+
+### 📫 Connect with me
+<!-- Apne links yahan daal dena (Discord, YouTube, etc.) -->
+[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com)
+
+---
+
+### 📊 GitHub Stats
+<!-- Ye baad mein add kar sakte ho -->
+<!-- 
+![Mayank's GitHub stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117)
 -->
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
+</div>
